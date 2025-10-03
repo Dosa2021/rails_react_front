@@ -13,7 +13,7 @@ class MainContainer extends React.Component {
 
 
 componentDidMount() {
-    axios.get('http://localhost:3001/products')
+    axios.get('https://rails-react-k2u0.onrender.com/products')
     .then((results) => {
       console.log(results)
       this.setState({products: results.data})
